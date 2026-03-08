@@ -1,0 +1,42 @@
+[
+{
+"title": "Password Reset",
+"content": "Users can reset their password by navigating to Settings, selecting Security, and clicking the Reset Password option."
+},
+{
+"title": "Account Creation",
+"content": "Users can create a new account by clicking Sign Up and entering their email address, password, and profile information."
+},
+{
+"title": "Account Verification",
+"content": "After signing up, users receive a verification email containing a link to activate their account."
+},
+{
+"title": "Subscription Plans",
+"content": "The platform offers Basic, Pro, and Enterprise subscription plans with increasing levels of features and support."
+},
+{
+"title": "Payment Methods",
+"content": "Users can pay using credit cards, debit cards, or supported digital payment gateways."
+},
+{
+"title": "Data Privacy",
+"content": "User data is encrypted during transmission and stored securely following industry security standards."
+},
+{
+"title": "Account Deletion",
+"content": "Users can permanently delete their account from Settings under the Account Management section."
+},
+{
+"title": "Technical Support",
+"content": "Users can contact technical support through the Help Center or by emailing support@company.com."
+},
+{
+"title": "Profile Update",
+"content": "Users can update personal information such as name, phone number, and address in the Profile Settings page."
+},
+{
+"title": "Password Security",
+"content": "Users are encouraged to create strong passwords containing letters, numbers, and symbols to enhance account security."
+}
+]
